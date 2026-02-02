@@ -1,0 +1,40 @@
+body {
+  background: linear-gradient(to bottom, #ffb6c1, #ffc0cb);
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive;
+  margin-top: 80px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 18px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 20px;
+  margin: 10px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+button:first-child {
+  background-color: #ff4d6d;
+  color: pink;
+}
+
+button:last-child {
+  background-color: #ddd;
+}
+
+.buttons {
+  position: relative;
+  height: 200px;
+}
+
